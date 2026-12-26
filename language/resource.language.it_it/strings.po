@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: XBMC Skins\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2024-07-26 11:25+0000\n"
+"PO-Revision-Date: 2026-12-26 19:18+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-arctic-zephyr-mod/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#31000"
 msgid "Limit number of items in widget"
@@ -827,7 +827,7 @@ msgstr "Rilasciato da"
 
 msgctxt "#31206"
 msgid "Similar"
-msgstr "Simile"
+msgstr "Simili"
 
 msgctxt "#31207"
 msgid "Movies by"
@@ -899,7 +899,7 @@ msgstr "Cast"
 
 msgctxt "#31224"
 msgid "Similar"
-msgstr "Simile"
+msgstr "Simili"
 
 msgctxt "#31225"
 msgid "Fanart"
@@ -1119,7 +1119,7 @@ msgstr "Scarica tutti artwork"
 
 msgctxt "#31279"
 msgid "Video decoder"
-msgstr "Decoder video"
+msgstr "Decodificatore video"
 
 msgctxt "#31280"
 msgid "Pixel format"
@@ -1219,7 +1219,7 @@ msgstr "Widget"
 
 msgctxt "#31304"
 msgid "Views"
-msgstr "Visualizzazioni"
+msgstr "Viste"
 
 msgctxt "#31305"
 msgid "HUBs"
@@ -1451,7 +1451,7 @@ msgstr "Mostra nomi file"
 
 msgctxt "#31367"
 msgid "Focus Bars (List Views)"
-msgstr "Barre di messa a fuoco (visualizzazioni elenco)"
+msgstr "Barre di messa a fuoco (viste elenco)"
 
 msgctxt "#31368"
 msgid "Show unwatched episodes count"
@@ -1495,7 +1495,7 @@ msgstr "TBD"
 
 msgctxt "#31378"
 msgid "Fallback label for ratings in list views"
-msgstr "Etichetta di ripiego per le valutazioni nelle visualizzazioni elenco"
+msgstr "Etichetta di ripiego per le valutazioni nelle viste elenco"
 
 msgctxt "#31379"
 msgid "Size of Icons"
@@ -1679,7 +1679,7 @@ msgstr "Elenco grande"
 
 msgctxt "#31424"
 msgid "Enable forced views (experimental)"
-msgstr "Abilita visualizzazioni forzate (sperimentale)"
+msgstr "Abilita viste forzate (sperimentale)"
 
 msgctxt "#31425"
 msgid "Seconds"
@@ -2119,7 +2119,7 @@ msgstr "Nascondi grafico, quando il widget non è focalizzato"
 
 msgctxt "#31536"
 msgid "Audio streams"
-msgstr "Tracce audio"
+msgstr "Flussi audio"
 
 msgctxt "#31537"
 msgid "Info slider"
@@ -2319,7 +2319,7 @@ msgstr "Tipo di elenco"
 
 msgctxt "#31593"
 msgid "Enable auto playing trailers in flix views"
-msgstr "Abilita riproduzione automatica trailer nelle visualizzazioni flix"
+msgstr "Abilita riproduzione automatica trailer nelle viste flix"
 
 msgctxt "#31594"
 msgid "Stop playback on next"

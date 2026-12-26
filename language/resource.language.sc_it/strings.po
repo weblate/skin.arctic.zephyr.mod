@@ -1,0 +1,2618 @@
+# Kodi Media Center language file
+# Addon Name: Arctic: Zephyr - Reloaded
+# Addon id: skin.arctic.zephyr.mod
+# Addon Provider: jurialmunkey, beatmasterrs
+msgid ""
+msgstr ""
+"Project-Id-Version: XBMC Skins\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2026-12-26 19:18+0000\n"
+"Last-Translator: asereze <lmelonimamo@yahoo.it>\n"
+"Language-Team: Sardinian (Italy) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-arctic-zephyr-mod/sc_it/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: sc_it\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
+
+msgctxt "#31000"
+msgid "Limit number of items in widget"
+msgstr "Lìmita su nùmeru de elementos in su trastu"
+
+msgctxt "#31001"
+msgid "Backup / Restore"
+msgstr "Còpia de seguresa / Riprìstinu"
+
+msgctxt "#31002"
+msgid "Animated posters"
+msgstr "Cartellones animados"
+
+msgctxt "#31003"
+msgid "Animated fanarts"
+msgstr "Fanart animadas"
+
+msgctxt "#31004"
+msgid "Show discart (fanart views)"
+msgstr "Ammustra s'immàgine de su discu (vistas fanart)"
+
+msgctxt "#31005"
+msgid "Alternate case (fanart views)"
+msgstr "Custòdia alternativa (vistas fanart)"
+
+msgctxt "#31006"
+msgid "Alternate status-overlays (fanart views)"
+msgstr "Indicadores de istadu alternativos (vistas fanart)"
+
+msgctxt "#31007"
+msgid "Title-overlays (symbols-view, deprecated)"
+msgstr "Tìtulos subrapostos (vista sìmbulos, obsoletu)"
+
+msgctxt "#31008"
+msgid "Show progress graphic"
+msgstr "Ammustra su gràficu de avantzamentu"
+
+msgctxt "#31009"
+msgid "Scroll entire page"
+msgstr "Iscurre sa pàgina intrea"
+
+msgctxt "#31010"
+msgid "Alternate case"
+msgstr "Custòdia alternativa"
+
+msgctxt "#31011"
+msgid "Show CD and case"
+msgstr "Ammustra su CD e sa custòdia"
+
+msgctxt "#31012"
+msgid "Hide border"
+msgstr "Cua s'oru"
+
+msgctxt "#31013"
+msgid "Feature ends at"
+msgstr "Ora de fine de su film"
+
+msgctxt "#31014"
+msgid "Netflix"
+msgstr "Netflix"
+
+msgctxt "#31015"
+msgid "Modern Fanart"
+msgstr "Fanart moderna"
+
+msgctxt "#31016"
+msgid "Old view selector"
+msgstr "Seletzionadore de vista betzu"
+
+msgctxt "#31017"
+msgid "Colored icon media flags"
+msgstr "Indicadores multimediales cun iconas a colores"
+
+msgctxt "#31018"
+msgid "Arctic: Zephyr - Reloaded"
+msgstr "Arctic: Zephyr - Reloaded"
+
+msgctxt "#31019"
+msgid "Supported Addons"
+msgstr "Cumplementos suportados"
+
+msgctxt "#31020"
+msgid "Resources"
+msgstr "Risorsas"
+
+msgctxt "#31021"
+msgid "Hide widget title"
+msgstr "Cua su tìtulu de su trastu"
+
+msgctxt "#31022"
+msgid "Video Infodialog"
+msgstr "Ventana de informatziones de su vìdeu"
+
+msgctxt "#31023"
+msgid "Awards"
+msgstr "Prèmios"
+
+msgctxt "#31024"
+msgid "Show clearlogo left bottom position (classic view only)"
+msgstr "Ammustra su clearlogo in bassu a manca (petzi in sa vista clàssica)"
+
+msgctxt "#31025"
+msgid "Show clearLogo"
+msgstr "Ammustra su clearlogo"
+
+msgctxt "#31026"
+msgid "Videolyrics"
+msgstr "Videolyrics"
+
+msgctxt "#31027"
+msgid "Shifted"
+msgstr "Iscurrimentu"
+
+msgctxt "#31028"
+msgid "Widgets fade animation"
+msgstr "Animatzione de isfumadura de sos trastos"
+
+msgctxt "#31029"
+msgid "Autoscrolling widget plot"
+msgstr "Iscurrimentu automàticu de sa trama de su trastu"
+
+msgctxt "#31030"
+msgid "movies in the library"
+msgstr "films in sa biblioteca"
+
+msgctxt "#31031"
+msgid "Use fanart instead of landscape on tvshows"
+msgstr "Imprea sa fanart in logu de s'immàgine orizontale pro sas sèries TV"
+
+msgctxt "#31032"
+msgid "Use fanart instead of landscape on movies"
+msgstr "Imprea sa fanart in logu de s'immàgine orizontale pro sos films"
+
+msgctxt "#31033"
+msgid "Use fanart instead of landscape on seasons"
+msgstr "Imprea sa fanart in logu de s'immàgine orizontale pro sas istajones"
+
+msgctxt "#31034"
+msgid "Hide bar/CD on lyrics"
+msgstr "Cua s'istanga/su CD cun sos testos de sas cantzones"
+
+msgctxt "#31035"
+msgid "Show PVR technical info"
+msgstr "Ammustra sas informatziones tècnicas de su PVR"
+
+msgctxt "#31036"
+msgid "Fullscreen Fanart"
+msgstr "Fanart a ischermu intreu"
+
+msgctxt "#31037"
+msgid "Extended Info"
+msgstr "Informatziones estèndidas"
+
+msgctxt "#31038"
+msgid "Hide filename and path"
+msgstr "Cua su nùmene de s'archìviu e su percursu"
+
+msgctxt "#31039"
+msgid "IPTV Recorder"
+msgstr "IPTV Recorder"
+
+msgctxt "#31040"
+msgid "Recordings"
+msgstr "Registratziones"
+
+msgctxt "#31041"
+msgid "Hide actor images"
+msgstr "Cua sas immàgines de sos atores"
+
+msgctxt "#31042"
+msgid "Add-On Widgets"
+msgstr "Trastos de sos cumplementos"
+
+msgctxt "#31043"
+msgid "Last Played Channels"
+msgstr "Ùrtimos canales bidos"
+
+msgctxt "#31044"
+msgid "All Channels"
+msgstr "Totu sos canales"
+
+msgctxt "#31045"
+msgid "New Movies"
+msgstr "Films noos"
+
+msgctxt "#31046"
+msgid "Recently Played Movies"
+msgstr "Films bidos de reghente"
+
+msgctxt "#31047"
+msgid "Random Movies"
+msgstr "Films a casu"
+
+msgctxt "#31048"
+msgid "In Progress Movies"
+msgstr "Films in cursu"
+
+msgctxt "#31049"
+msgid "Top Rated Movies"
+msgstr "Films cun sos votos prus artos"
+
+msgctxt "#31050"
+msgid "Top 250 Movies"
+msgstr "Sos 250 films mègius"
+
+msgctxt "#31051"
+msgid "Unwatched Movies"
+msgstr "Films non bidos"
+
+msgctxt "#31052"
+msgid "Movie Sets"
+msgstr "Colletziones de films"
+
+msgctxt "#31053"
+msgid "New Tv Shows"
+msgstr "Sèries TV noas"
+
+msgctxt "#31054"
+msgid "Recently Watched TV Shows"
+msgstr "Sèries TV bidas de reghente"
+
+msgctxt "#31056"
+msgid "Random Tv Shows"
+msgstr "Sèries TV a casu"
+
+msgctxt "#31057"
+msgid "Top Rated Tv Shows"
+msgstr "Sèries TV cun sos votos prus artos"
+
+msgctxt "#31058"
+msgid "New Episodes"
+msgstr "Episòdios noos"
+
+msgctxt "#31059"
+msgid "Recently Played Episodes"
+msgstr "Episòdios bidos de reghente"
+
+msgctxt "#31060"
+msgid "Random Episodes"
+msgstr "Episòdios a casu"
+
+msgctxt "#31061"
+msgid "Unwatched Episodes"
+msgstr "Episòdios non bidos"
+
+msgctxt "#31062"
+msgid "In Progress Episodes"
+msgstr "Episòdios in cursu"
+
+msgctxt "#31063"
+msgid "Top Rated Episodes"
+msgstr "Episòdios cun sos votos prus artos"
+
+msgctxt "#31064"
+msgid "New Albums"
+msgstr "Albums noos"
+
+msgctxt "#31065"
+msgid "Recently Played Albums"
+msgstr "Albums riproduidos de reghente"
+
+msgctxt "#31066"
+msgid "Top Albums"
+msgstr "Albums mègius"
+
+msgctxt "#31067"
+msgid "Random Albums"
+msgstr "Albums a casu"
+
+msgctxt "#31068"
+msgid "Random Artists"
+msgstr "Artistas a casu"
+
+msgctxt "#31071"
+msgid "Show fanart/landscape view"
+msgstr "Ammustra sa vista fanart/orizontale"
+
+msgctxt "#31072"
+msgid "Poster Flix"
+msgstr "Poster Flix"
+
+msgctxt "#31073"
+msgid "Show clearlogo instead of title"
+msgstr "Ammustra su clearlogo in logu de su tìtulu"
+
+msgctxt "#31074"
+msgid "Enable blur"
+msgstr "Abìlita s'isfocadura"
+
+msgctxt "#31075"
+msgid "Effect also on home"
+msgstr "S'efetu puru in sa pàgina printzipale"
+
+msgctxt "#31076"
+msgid "This view"
+msgstr "Custa vista"
+
+msgctxt "#31077"
+msgid "Misc"
+msgstr "Vàrias"
+
+msgctxt "#31078"
+msgid "Global options"
+msgstr "Optziones globales"
+
+msgctxt "#31079"
+msgid "Show discart"
+msgstr "Ammustra s'immàgine de su discu"
+
+msgctxt "#31080"
+msgid "Fullsize fanart"
+msgstr "Fanart a mannària intrea"
+
+msgctxt "#31081"
+msgid "Double-Flix"
+msgstr "Double-Flix"
+
+msgctxt "#31082"
+msgid "Flip poster/fanart"
+msgstr "Iscàmbia cartellone/fanart"
+
+msgctxt "#31083"
+msgid "Show list instead of posters"
+msgstr "Ammustra una lista in logu de sos cartellones"
+
+msgctxt "#31084"
+msgid "Show clearlogo on top instead on fanart"
+msgstr "Ammustra su clearlogo in susu in logu de in sa fanart"
+
+msgctxt "#31085"
+msgid "Fanart & poster 2"
+msgstr "Fanart e cartellone 2"
+
+msgctxt "#31086"
+msgid "Show extended infos on list"
+msgstr "Ammustra sas informatziones estèndidas in sa lista"
+
+msgctxt "#31087"
+msgid "episodes watched"
+msgstr "episòdios bidos"
+
+msgctxt "#31088"
+msgid "h"
+msgstr "h"
+
+msgctxt "#31089"
+msgid "m"
+msgstr "m"
+
+msgctxt "#31090"
+msgid "New time format"
+msgstr "Formadu de ora nou"
+
+msgctxt "#31091"
+msgid "Double-Flix Banner"
+msgstr "Insigna Double-Flix"
+
+msgctxt "#31092"
+msgid "Flip fanart/banner"
+msgstr "Iscàmbia fanart/insigna"
+
+msgctxt "#31093"
+msgid "Hourly forecast"
+msgstr "Previsiones pro ora"
+
+msgctxt "#31094"
+msgid "Next days forecast"
+msgstr "Previsiones pro sas dies imbenientes"
+
+msgctxt "#31095"
+msgid "Show RSS Feed on home menu"
+msgstr "Ammustra su flussu RSS in su menù printzipale"
+
+msgctxt "#31096"
+msgid "Show RSS Feed on top instead on bottom"
+msgstr "Ammustra su flussu RSS in susu in logu de in bassu"
+
+msgctxt "#31097"
+msgid "RSS Feed"
+msgstr "Flussu RSS"
+
+msgctxt "#31098"
+msgid "Flip list and info"
+msgstr "Iscàmbia lista e informatziones"
+
+msgctxt "#31099"
+msgid "Vertical Shifted"
+msgstr "Iscurrimentu verticale"
+
+msgctxt "#31100"
+msgid "Defaults"
+msgstr "Predefinidos"
+
+msgctxt "#31101"
+msgid "items"
+msgstr "elementos"
+
+msgctxt "#31102"
+msgid "min"
+msgstr "min"
+
+msgctxt "#31103"
+msgid "Live TV"
+msgstr "TV in direta"
+
+msgctxt "#31104"
+msgid "Used Memory"
+msgstr "Memòria impreada"
+
+msgctxt "#31105"
+msgid "Spotlight"
+msgstr "Primu pranu"
+
+msgctxt "#31106"
+msgid "Finishes at"
+msgstr "Ora de fine"
+
+msgctxt "#31107"
+msgid "Video Stream"
+msgstr "Flussu de vìdeu"
+
+msgctxt "#31108"
+msgid "Show original"
+msgstr "Ammustra s'originale"
+
+msgctxt "#31109"
+msgid "Customise home menu"
+msgstr "Personaliza su menù printzipale"
+
+msgctxt "#31110"
+msgid "Background"
+msgstr "Isfundu"
+
+msgctxt "#31111"
+msgid "Show now playing video in background"
+msgstr "Ammustra su vìdeu in riprodutzione in s'isfundu"
+
+msgctxt "#31112"
+msgid "Submenu"
+msgstr "Sutamenù"
+
+msgctxt "#31113"
+msgid "No Timer"
+msgstr "Perunu temporizadore"
+
+msgctxt "#31114"
+msgid "Show effect"
+msgstr "Ammustra s'efetu"
+
+msgctxt "#31115"
+msgid "Show header"
+msgstr "Ammustra s'intestatzione"
+
+msgctxt "#31116"
+msgid "DVD Menu"
+msgstr "Menù de su DVD"
+
+msgctxt "#31117"
+msgid "3D Mode"
+msgstr "Modalidade 3D"
+
+msgctxt "#31118"
+msgid "Show artist slideshow"
+msgstr "Ammustra sa presentatzione de sos artistas"
+
+msgctxt "#31119"
+msgid "Show visualisation behind slideshow"
+msgstr "Ammustra sa visualizatzione in palas de sa presentatzione"
+
+msgctxt "#31120"
+msgid "Animate artist slideshow"
+msgstr "Ànima sa presentatzione de sos artistas"
+
+msgctxt "#31121"
+msgid "Show fanart"
+msgstr "Ammustra sa fanart"
+
+msgctxt "#31122"
+msgid "     Settings"
+msgstr "     Impostatziones"
+
+msgctxt "#31123"
+msgid "Change image"
+msgstr "Càmbia s'immàgine"
+
+msgctxt "#31124"
+msgid "Blur radius"
+msgstr "Ràdiu de s'isfocadura"
+
+msgctxt "#31125"
+msgid "Set your favourite settings"
+msgstr "Issèbera sas impostatziones chi preferis"
+
+msgctxt "#31126"
+msgid "Accent colors"
+msgstr "Colores de cuntrastu"
+
+msgctxt "#31127"
+msgid "default"
+msgstr "predefinidu"
+
+msgctxt "#31128"
+msgid "Rating stars (media flags section)"
+msgstr "Isteddos de votu (setzione de sos indicadores multimediales)"
+
+msgctxt "#31129"
+msgid "MPAA rating (media flags section)"
+msgstr "Classificatzione MPAA (setzione de sos indicadores multimediales)"
+
+msgctxt "#31130"
+msgid "Focus squares"
+msgstr "Cuadrados de seletzione"
+
+msgctxt "#31131"
+msgid "Accents, highlights, focusbuttons"
+msgstr "Cuntrastos, evidèntzias, butones seletzionados"
+
+msgctxt "#31132"
+msgid "Userrating (media flags section)"
+msgstr "Votu de s'utente (setzione de sos indicadores multimediales)"
+
+msgctxt "#31133"
+msgid "Hide watched"
+msgstr "Cua sos elementos bidos"
+
+msgctxt "#31134"
+msgid "reset colors?"
+msgstr "ripristinare sos colores?"
+
+msgctxt "#31135"
+msgid "Hide scrolling text"
+msgstr "Cua su testu chi iscurret"
+
+msgctxt "#31136"
+msgid "All colors are reset to their default values"
+msgstr "Totu sos colores benint ripristinados a sos valores predefinidos"
+
+msgctxt "#31137"
+msgid "[CR]Arctic: Zephyr - Reloaded is based on the third iteration of the Arctic skin created by jurialmunkey. [CR]Arctic focuses on being simple, clean and minimalistic with a light spin.[CR]If you have any thoughts on this Skin, feel free to let me know at [CR][CR]https://forum.kodi.tv/showthread.php?tid=337862"
+msgstr "[CR]Arctic: Zephyr - Reloaded est basadu subra de sa tertza versione de sa bestimenta Arctic creada dae jurialmunkey. [CR]Arctic punnat a èssere sèmplitze, pulida e minimalista, cun unu tocu lèbiu.[CR]Si tenes cale si siat idea subra de custa bestimenta, nara·mi·lu in [CR][CR]https://forum.kodi.tv/showthread.php?tid=337862"
+
+msgctxt "#31138"
+msgid "Content Loading"
+msgstr "Carrigamentu de sos cuntenutos"
+
+msgctxt "#31139"
+msgid "Play trailer in windowed mode"
+msgstr "Riprodui su trailer in modalidade ventana"
+
+msgctxt "#31140"
+msgid "Kodi logo"
+msgstr "Logotipu de Kodi"
+
+msgctxt "#31141"
+msgid "Youtube"
+msgstr "YouTube"
+
+msgctxt "#31142"
+msgid "Use low list"
+msgstr "Imprea sa lista bassa"
+
+msgctxt "#31143"
+msgid "Set weather fanart"
+msgstr "Imposta sa fanart de su mèteu"
+
+msgctxt "#31144"
+msgid "Widgets"
+msgstr "Trastos"
+
+msgctxt "#31145"
+msgid "Show weather"
+msgstr "Ammustra su mèteu"
+
+msgctxt "#31146"
+msgid "Animate fanart"
+msgstr "Ànima sa fanart"
+
+msgctxt "#31147"
+msgid "Extra Info"
+msgstr "Informatziones agiuntivas"
+
+msgctxt "#31148"
+msgid "Wrap list"
+msgstr "Lista a tziclu"
+
+msgctxt "#31149"
+msgid "Replace widget fanart with background"
+msgstr "Sostitui sa fanart de su trastu cun s'isfundu"
+
+msgctxt "#31150"
+msgid "Set fallback image"
+msgstr "Imposta s'immàgine de riserva"
+
+msgctxt "#31151"
+msgid "Power Menu"
+msgstr "Menù de istudadura"
+
+msgctxt "#31152"
+msgid "Furniture"
+msgstr "Elementos de s'interfache"
+
+msgctxt "#31153"
+msgid "Show clock"
+msgstr "Ammustra su rellògiu"
+
+msgctxt "#31154"
+msgid "Show media flags"
+msgstr "Ammustra sos indicadores multimediales"
+
+msgctxt "#31155"
+msgid "Show now playing info"
+msgstr "Ammustra sas informatziones de \"In riprodutzione como\""
+
+msgctxt "#31156"
+msgid "[COLOR=$VAR[ColorHighlight]]Reloaded[/COLOR] Skin-Settings"
+msgstr "Impostatziones de sa bestimenta [COLOR=$VAR[ColorHighlight]]Reloaded[/COLOR]"
+
+msgctxt "#31157"
+msgid "Extended info of"
+msgstr "Informatziones estèndidas de"
+
+msgctxt "#31158"
+msgid "Trailer of"
+msgstr "Trailer de"
+
+msgctxt "#31159"
+msgid "Movies by"
+msgstr "Films de"
+
+msgctxt "#31160"
+msgid "Tv Shows by"
+msgstr "Sèries TV de"
+
+msgctxt "#31161"
+msgid "[B]Configure System Settings[/B][CR][CR] •     Setup and calibrate displays[CR] •     Configure audio output[CR] •     Setup remote controls[CR] •     Set power saving options[CR] •     Enable debugging[CR] •     Setup master lock"
+msgstr "[B]Cunfigura sas impostatziones de sistema[/B][CR][CR] •     Imposta e càlibra sos ischermos[CR] •     Cunfigura s'essida de s'àudio[CR] •     Imposta sos telecumandos[CR] •     Imposta sas optziones de rispàrmiu de energia[CR] •     Abìlita sa depuratzione[CR] •     Imposta su blocu printzipale"
+
+msgctxt "#31162"
+msgid "[B]Configure Add-Ons[/B][CR][CR] •     Manage your installed Add-ons[CR] •     Install Add-ons from kodi.tv[CR] •     Modify Add-on settings"
+msgstr "[B]Cunfigura sos cumplementos[/B][CR][CR] •     Gesti sos cumplementos installados[CR] •     Installa cumplementos dae kodi.tv[CR] •     Modìfica sas impostatziones de sos cumplementos"
+
+msgctxt "#31163"
+msgid "[B]Configure TV Settings[/B][CR][CR] •     Change full screen info[CR] •     Manage EPG data settings"
+msgstr "[B]Cunfigura sas impostatziones de sa TV[/B][CR][CR] •     Càmbia sas informatziones a ischermu intreu[CR] •     Gesti sas impostatziones de sos datos de s'EPG"
+
+msgctxt "#31164"
+msgid "[B]Configure Service Settings[/B][CR][CR] •     Control via UPnP and HTTP[CR] •     Configure file sharing[CR] •     Enable Zeroconf[CR] •     Configure AirPlay"
+msgstr "[B]Cunfigura sas impostatziones de sos servìtzios[/B][CR][CR] •     Controllu cun UPnP e HTTP[CR] •     Cunfigura sa cumpartzidura de archìvios[CR] •     Abìlita Zeroconf[CR] •     Cunfigura AirPlay"
+
+msgctxt "#31165"
+msgid "[B]Configure Profile Settings[/B][CR][CR] •     Setup user profiles[CR] •     Enable login screen[CR] •     Set master locks[CR] •     Control access to content"
+msgstr "[B]Cunfigura sas impostatziones de sos profilos[/B][CR][CR] •     Imposta sos profilos de utente[CR] •     Abìlita s'ischermu de atzessu[CR] •     Imposta sos blocos printzipales[CR] •     Controlla s'atzessu a sos cuntenutos"
+
+msgctxt "#31166"
+msgid "[B]Configure Skin Settings[/B][CR][CR] •     Customise the home screen[CR] •     Set background options[CR] •     Configure OSD options[CR] •     Enable add-on support[CR] •     Disable screen elements"
+msgstr "[B]Cunfigura sas impostatziones de sa bestimenta[/B][CR][CR] •     Personaliza sa pàgina printzipale[CR] •     Imposta sas optziones de s'isfundu[CR] •     Cunfigura sas optziones de s'OSD[CR] •     Abìlita su suportu pro sos cumplementos[CR] •     Disabìlita elementos de s'ischermu"
+
+msgctxt "#31167"
+msgid "[B]View System Information[/B][CR][CR] •     Summary[CR] •     Storage[CR] •     Network[CR] •     Video[CR] •     Hardware[CR] •     PVR Backend"
+msgstr "[B]Ammustra sas informatziones de sistema[/B][CR][CR] •     Resumu[CR] •     Memòria[CR] •     Rete[CR] •     Vìdeu[CR] •     Hardware[CR] •     Backend PVR"
+
+msgctxt "#31168"
+msgid "Startup video or music playlist"
+msgstr "Iscalita de aviu de vìdeos o de mùsica"
+
+msgctxt "#31169"
+msgid "Extras"
+msgstr "Extra"
+
+msgctxt "#31170"
+msgid "Cinema Experience"
+msgstr "Cinema Experience"
+
+msgctxt "#31171"
+msgid "Movies by"
+msgstr "Films de"
+
+msgctxt "#31172"
+msgid "Show music visualisation in background"
+msgstr "Ammustra sa visualizatzione musicale in s'isfundu"
+
+msgctxt "#31173"
+msgid "Recently added"
+msgstr "Annantos de reghente"
+
+msgctxt "#31174"
+msgid "Recently played"
+msgstr "Riproduidos de reghente"
+
+msgctxt "#31175"
+msgid "Play random"
+msgstr "Riprodui a casu"
+
+msgctxt "#31176"
+msgid "Delete Settings Shortcut"
+msgstr "Iscantzella s'incurtzadura de sas impostatziones"
+
+msgctxt "#31177"
+msgid "Are you sure you want to remove the settings shortcut?[CR]Please ensure that you have an alternative method of accessing settings before you remove this shortcut."
+msgstr "Ses seguru chi cheres bogare s'incurtzadura de sas impostatziones?[CR]Assegura·ti de tènnere un'àteru mètodu pro atzèdere a sas impostatziones in antis de bogare custa incurtzadura."
+
+msgctxt "#31178"
+msgid "Hub items"
+msgstr "Elementos de su tzentru"
+
+msgctxt "#31180"
+msgid "Cast of"
+msgstr "Atores de"
+
+msgctxt "#31181"
+msgid "Similar to"
+msgstr "Sìmiles a"
+
+msgctxt "#31182"
+msgid "Fanart of"
+msgstr "Fanart de"
+
+msgctxt "#31183"
+msgid "Youtube videos of"
+msgstr "Vìdeos de YouTube de"
+
+msgctxt "#31184"
+msgid "Crew of"
+msgstr "Personale de"
+
+msgctxt "#31185"
+msgid "Big poster"
+msgstr "Cartellone mannu"
+
+msgctxt "#31186"
+msgid "Use circular icons in dialogs"
+msgstr "Imprea iconas tundas in sas ventanas de diàlogu"
+
+msgctxt "#31187"
+msgid "Filmography of"
+msgstr "Filmografia de"
+
+msgctxt "#31188"
+msgid "TV Show appearances of"
+msgstr "Aparitziones in sèries TV de"
+
+msgctxt "#31189"
+msgid "Discography of"
+msgstr "Discografia de"
+
+msgctxt "#31190"
+msgid "Show icons"
+msgstr "Ammustra sas iconas"
+
+msgctxt "#31191"
+msgid "Directed by"
+msgstr "Diretu dae"
+
+msgctxt "#31192"
+msgid "Movie Hub"
+msgstr "Tzentru de sos films"
+
+msgctxt "#31193"
+msgid "TV Hub"
+msgstr "Tzentru TV"
+
+msgctxt "#31194"
+msgid "View Options"
+msgstr "Optziones de vista"
+
+msgctxt "#31195"
+msgid "Reload Skin"
+msgstr "Torra a carrigare sa bestimenta"
+
+msgctxt "#31196"
+msgid "Content of"
+msgstr "Cuntenutu de"
+
+msgctxt "#31197"
+msgid "Show weather with clock"
+msgstr "Ammustra su mèteu cun su rellògiu"
+
+msgctxt "#31198"
+msgid "Cards"
+msgstr "Ischedas"
+
+msgctxt "#31199"
+msgid "Kiosk mode"
+msgstr "Modalidade chioscu"
+
+msgctxt "#31200"
+msgid "Only display widgets when pressing up"
+msgstr "Ammustra sos trastos petzi cando incarcas a susu"
+
+msgctxt "#31201"
+msgid "Show detailed info when video is paused"
+msgstr "Ammustra sas informatziones detalliadas cando su vìdeu est in pàusa"
+
+msgctxt "#31202"
+msgid "Use horizontal submenu"
+msgstr "Imprea su sutamenù orizontale"
+
+msgctxt "#31203"
+msgid "Artwork Beef"
+msgstr "Artwork Beef"
+
+msgctxt "#31204"
+msgid "Similar to"
+msgstr "Sìmiles a"
+
+msgctxt "#31205"
+msgid "Released by"
+msgstr "Publicadu dae"
+
+msgctxt "#31206"
+msgid "Similar"
+msgstr "Sìmiles"
+
+msgctxt "#31207"
+msgid "Movies by"
+msgstr "Films de"
+
+msgctxt "#31208"
+msgid "In Cinemas"
+msgstr "In sos tzìnemas"
+
+msgctxt "#31209"
+msgid "Upcoming"
+msgstr "Chi ant a essire"
+
+msgctxt "#31210"
+msgid "Popular"
+msgstr "Populares"
+
+msgctxt "#31211"
+msgid "Top Rated"
+msgstr "Cun sos votos prus artos"
+
+msgctxt "#31212"
+msgid "Airing"
+msgstr "In trasmissione"
+
+msgctxt "#31213"
+msgid "Today"
+msgstr "Oe"
+
+msgctxt "#31214"
+msgid "Show plot"
+msgstr "Ammustra sa trama"
+
+msgctxt "#31215"
+msgid "Unwatched"
+msgstr "Non bidos"
+
+msgctxt "#31216"
+msgid "Tracklist of"
+msgstr "Lista de rastas de"
+
+msgctxt "#31217"
+msgid "Show clearart with video information"
+msgstr "Ammustra su clearart cun sas informatziones de su vìdeu"
+
+msgctxt "#31218"
+msgid "Show numeric rating"
+msgstr "Ammustra su votu numèricu"
+
+msgctxt "#31219"
+msgid "Show reflections"
+msgstr "Ammustra sos riflessos"
+
+msgctxt "#31220"
+msgid "Next Aired"
+msgstr "Trasmissione imbeniente"
+
+msgctxt "#31221"
+msgid "Studio"
+msgstr "Istùdiu"
+
+msgctxt "#31222"
+msgid "Sorry, we don't have any data for that."
+msgstr "Nos dispraghet, non tenimus datos pro custu."
+
+msgctxt "#31223"
+msgid "Cast"
+msgstr "Atores"
+
+msgctxt "#31224"
+msgid "Similar"
+msgstr "Sìmiles"
+
+msgctxt "#31225"
+msgid "Fanart"
+msgstr "Fanart"
+
+msgctxt "#31226"
+msgid "Youtube"
+msgstr "YouTube"
+
+msgctxt "#31227"
+msgid "Crew"
+msgstr "Personale"
+
+msgctxt "#31228"
+msgid "TV Show appearances"
+msgstr "Aparitziones in sèries TV"
+
+msgctxt "#31229"
+msgid "Discography"
+msgstr "Discografia"
+
+msgctxt "#31230"
+msgid "Tracklist"
+msgstr "Lista de rastas"
+
+msgctxt "#31231"
+msgid "Screenshots of"
+msgstr "Ischermadas de"
+
+msgctxt "#31232"
+msgid "Reboot to eMMC/NAND"
+msgstr "Torra a aviare in eMMC/NAND"
+
+msgctxt "#31233"
+msgid "died on"
+msgstr "morte su"
+
+msgctxt "#31234"
+msgid "Fanart overlay"
+msgstr "Fanart subraposta"
+
+msgctxt "#31235"
+msgid "Show banner?"
+msgstr "Ammustrare s'insigna?"
+
+msgctxt "#31236"
+msgid "Now playing..."
+msgstr "In riprodutzione como..."
+
+msgctxt "#31237"
+msgid "Use minimal busy loader in header"
+msgstr "Imprea un'indicadore de carrigamentu mìnimu in s'intestatzione"
+
+msgctxt "#31238"
+msgid "Select highlight color"
+msgstr "Seletziona su colore de evidèntzia"
+
+msgctxt "#31239"
+msgid "Current Color"
+msgstr "Colore atuale"
+
+msgctxt "#31240"
+msgid "Square Light"
+msgstr "Cuadradu lèbiu"
+
+msgctxt "#31241"
+msgid "Icons Info"
+msgstr "Iconas cun informatziones"
+
+msgctxt "#31242"
+msgid "Provided by themoviedb.org"
+msgstr "Frunidu dae themoviedb.org"
+
+msgctxt "#31243"
+msgid "Hide OSD on lyrics"
+msgstr "Cua s'OSD cun sos testos de sas cantzones"
+
+msgctxt "#31244"
+msgid "Banner Wall"
+msgstr "Muru de insignas"
+
+msgctxt "#31245"
+msgid "Startup image"
+msgstr "Immàgine de aviu"
+
+msgctxt "#31246"
+msgid "Show icon media flags"
+msgstr "Ammustra sos indicadores multimediales a iconas"
+
+msgctxt "#31247"
+msgid "Home menu style"
+msgstr "Istile de su menù printzipale"
+
+msgctxt "#31248"
+msgid "Featured"
+msgstr "In evidèntzia"
+
+msgctxt "#31249"
+msgid "Classic"
+msgstr "Clàssicu"
+
+msgctxt "#31250"
+msgid "Vertical"
+msgstr "Verticale"
+
+msgctxt "#31251"
+msgid "Seasons of"
+msgstr "Istajones de"
+
+msgctxt "#31252"
+msgid "Collections of"
+msgstr "Colletziones de"
+
+msgctxt "#31253"
+msgid "Always display info and osd controls on music visualisation"
+msgstr "Ammustra semper sas informatziones e sos controllos de s'OSD in sa visualizatzione musicale"
+
+msgctxt "#31254"
+msgid "Show plot overlay after 3 second delay"
+msgstr "Ammustra sa trama subraposta a pustis de 3 segundos"
+
+msgctxt "#31255"
+msgid "Collections"
+msgstr "Colletziones"
+
+msgctxt "#31256"
+msgid "Homepage"
+msgstr "Pàgina printzipale"
+
+msgctxt "#31257"
+msgid "Extended Song Info"
+msgstr "Informatziones estèndidas de sa cantzone"
+
+msgctxt "#31258"
+msgid "Fanart Thumbs"
+msgstr "Miniaturas de sa fanart"
+
+msgctxt "#31259"
+msgid "Extra fanart"
+msgstr "Fanart extra"
+
+msgctxt "#31260"
+msgid "Set weather icons"
+msgstr "Imposta sas iconas de su mèteu"
+
+msgctxt "#31261"
+msgid "Widget aspect"
+msgstr "Aspetu de su trastu"
+
+msgctxt "#31262"
+msgid "Poster"
+msgstr "Cartellone"
+
+msgctxt "#31263"
+msgid "Square"
+msgstr "Cuadradu"
+
+msgctxt "#31264"
+msgid "Extended List"
+msgstr "Lista estèndida"
+
+msgctxt "#31265"
+msgid "Fanart"
+msgstr "Fanart"
+
+msgctxt "#31266"
+msgid "Widget"
+msgstr "Trastu"
+
+msgctxt "#31267"
+msgid "Action"
+msgstr "Atzione"
+
+msgctxt "#31268"
+msgid "Label"
+msgstr "Eticheta"
+
+msgctxt "#31269"
+msgid "Fallback widget"
+msgstr "Trastu de riserva"
+
+msgctxt "#31270"
+msgid "Video / Music OSD"
+msgstr "OSD de vìdeu / mùsica"
+
+msgctxt "#31271"
+msgid "Single Image"
+msgstr "Immàgine ùnica"
+
+msgctxt "#31272"
+msgid "Multi Image"
+msgstr "Prus immàgines"
+
+msgctxt "#31273"
+msgid "Hub widget"
+msgstr "Trastu de su tzentru"
+
+msgctxt "#31274"
+msgid "Most played Song"
+msgstr "Cantzones prus riproduidas"
+
+msgctxt "#31275"
+msgid "[B]Configure Interface Settings[/B][CR][CR] •     Skin[CR] •     Region[CR] •     Control[CR] •     Screensaver[CR] •     Master Lock[CR]"
+msgstr "[B]Cunfigura sas impostatziones de s'interfache[/B][CR][CR] •     Bestimenta[CR] •     Regione[CR] •     Controllu[CR] •     Sarvaischermu[CR] •     Blocu printzipale[CR]"
+
+msgctxt "#31276"
+msgid "[B]Configure Library Settings[/B][CR][CR] •     Display[CR] •     Navigation[CR] •     Media Database[CR]"
+msgstr "[B]Cunfigura sas impostatziones de sa biblioteca[/B][CR][CR] •     Visualizatzione[CR] •     Navigatzione[CR] •     Base de datos multimediale[CR]"
+
+msgctxt "#31277"
+msgid "[B]Configure Player Settings[/B][CR][CR] •     Playback Actions[CR] •     How Content is Played[CR]"
+msgstr "[B]Cunfigura sas impostatziones de su leghidore[/B][CR][CR] •     Atziones de riprodutzione[CR] •     Comente si riproduint sos cuntenutos[CR]"
+
+msgctxt "#31278"
+msgid "Download all artwork"
+msgstr "Iscàrriga totu sas illustratziones"
+
+msgctxt "#31279"
+msgid "Video decoder"
+msgstr "Decodificadore de vìdeu"
+
+msgctxt "#31280"
+msgid "Pixel format"
+msgstr "Formadu de sos pixels"
+
+msgctxt "#31281"
+msgid "Play Speed"
+msgstr "Velotzidade de riprodutzione"
+
+msgctxt "#31282"
+msgid "Special Features"
+msgstr "Cuntenutos ispetziales"
+
+msgctxt "#31283"
+msgid "Select artwork"
+msgstr "Seletziona sas illustratziones"
+
+msgctxt "#31284"
+msgid "Download artwork"
+msgstr "Iscàrriga sas illustratziones"
+
+msgctxt "#31285"
+msgid "Top Songs"
+msgstr "Cantzones mègius"
+
+msgctxt "#31286"
+msgid "Random Songs"
+msgstr "Cantzones a casu"
+
+msgctxt "#31287"
+msgid "Modern"
+msgstr "Modernu"
+
+msgctxt "#31288"
+msgid "Weather - daily"
+msgstr "Mèteu - de cada die"
+
+msgctxt "#31289"
+msgid "Weather - hourly"
+msgstr "Mèteu - de cada ora"
+
+msgctxt "#31290"
+msgid "Open Player Process Information"
+msgstr "Aberi sas informatziones de su protzessu de riprodutzione"
+
+msgctxt "#31291"
+msgid "Player-Cache"
+msgstr "Memòria temporànea de su leghidore"
+
+msgctxt "#31292"
+msgid "Channel List"
+msgstr "Lista de canales"
+
+msgctxt "#31293"
+msgid "Reloaded"
+msgstr "Reloaded"
+
+msgctxt "#31294"
+msgid "Side"
+msgstr "Laterale"
+
+msgctxt "#31295"
+msgid "OSD view mode:"
+msgstr "Modalidade de visualizatzione de s'OSD:"
+
+msgctxt "#31296"
+msgid "This is your personal rating and will not be published."
+msgstr "Custu est su votu personale tuo e no at a èssere publicadu."
+
+msgctxt "#31297"
+msgid "       "
+msgstr "       "
+
+msgctxt "#31298"
+msgid "Video / Music Infodialog"
+msgstr "Ventana de informatziones de vìdeu / mùsica"
+
+msgctxt "#31299"
+msgid "Show plot on HUB"
+msgstr "Ammustra sa trama in su tzentru"
+
+msgctxt "#31300"
+msgid "Colors"
+msgstr "Colores"
+
+msgctxt "#31301"
+msgid "Video OSD"
+msgstr "OSD de su vìdeu"
+
+msgctxt "#31302"
+msgid "Music OSD"
+msgstr "OSD de sa mùsica"
+
+msgctxt "#31303"
+msgid "Widgets"
+msgstr "Trastos"
+
+msgctxt "#31304"
+msgid "Views"
+msgstr "Vistas"
+
+msgctxt "#31305"
+msgid "HUBs"
+msgstr "Tzentros"
+
+msgctxt "#31307"
+msgid "ClearArt"
+msgstr "ClearArt"
+
+msgctxt "#31308"
+msgid "Blur-Settings"
+msgstr "Impostatziones de s'isfocadura"
+
+msgctxt "#31309"
+msgid "Media-Flags"
+msgstr "Indicadores multimediales"
+
+msgctxt "#31310"
+msgid "Enable grid"
+msgstr "Abìlita sa grìllia"
+
+msgctxt "#31311"
+msgid "Hide play/pause info"
+msgstr "Cua sas informatziones de riprodutzione/pàusa"
+
+msgctxt "#31312"
+msgid "Auto close OSD after delay (in seconds)"
+msgstr "Serra in automàticu s'OSD a pustis de unu ritardu (in segundos)"
+
+msgctxt "#31313"
+msgid "Random Artists with biography only"
+msgstr "Artistas a casu (petzi cun biografia)"
+
+msgctxt "#31314"
+msgid "People"
+msgstr "Persones"
+
+msgctxt "#31315"
+msgid "Recently added Artists"
+msgstr "Artistas annantos de reghente"
+
+msgctxt "#31316"
+msgid "Recently added Artists with biography only"
+msgstr "Artistas annantos de reghente (petzi cun biografia)"
+
+msgctxt "#31317"
+msgid "Top 20 User Rated Movies"
+msgstr "Sos 20 films cun sos votos de sos utentes prus artos"
+
+msgctxt "#31318"
+msgid "Reset skin settings to defaults?"
+msgstr "Ripristinare sas impostatziones de sa bestimenta a sos valores predefinidos?"
+
+msgctxt "#31319"
+msgid "Reset skin settings to defaults? WARNING: This will also reset your home menu to skin defaults!"
+msgstr "Ripristinare sas impostatziones de sa bestimenta a sos valores predefinidos? DAE CARA: custu at a ripristinare puru su menù printzipale tuo a sos valores predefinidos de sa bestimenta!"
+
+msgctxt "#31320"
+msgid "Random Actors ordered by movies"
+msgstr "Atores a casu ordinados pro films"
+
+msgctxt "#31321"
+msgid "New Unwatched Movies"
+msgstr "Films noos non bidos"
+
+msgctxt "#31322"
+msgid "New Unwatched Episodes"
+msgstr "Episòdios noos non bidos"
+
+msgctxt "#31323"
+msgid "New Unwatched Tv Shows"
+msgstr "Sèries TV noas non bidas"
+
+msgctxt "#31324"
+msgid "Search results for"
+msgstr "Resurtados de sa chirca pro"
+
+msgctxt "#31325"
+msgid "Side Cards"
+msgstr "Ischedas laterales"
+
+msgctxt "#31326"
+msgid "Show temperature and icon"
+msgstr "Ammustra sa temperadura e s'icona"
+
+msgctxt "#31327"
+msgid "Seasons Info"
+msgstr "Informatziones de sas istajones"
+
+msgctxt "#31328"
+msgid "Deeper shadows"
+msgstr "Umbras prus profundas"
+
+msgctxt "#31330"
+msgid "ClearLogo"
+msgstr "ClearLogo"
+
+msgctxt "#31331"
+msgid "Show ClearLogo/Art"
+msgstr "Ammustra su ClearLogo/ClearArt"
+
+msgctxt "#31332"
+msgid "More of"
+msgstr "Àteros de"
+
+msgctxt "#31333"
+msgid "Poster Wall Small"
+msgstr "Muru de cartellones piticu"
+
+msgctxt "#31334"
+msgid "5"
+msgstr "5"
+
+msgctxt "#31335"
+msgid "10"
+msgstr "10"
+
+msgctxt "#31336"
+msgid "15"
+msgstr "15"
+
+msgctxt "#31337"
+msgid "20"
+msgstr "20"
+
+msgctxt "#31338"
+msgid "25"
+msgstr "25"
+
+msgctxt "#31339"
+msgid "Auto-scrolling widgets (seconds)"
+msgstr "Iscurrimentu automàticu de sos trastos (segundos)"
+
+msgctxt "#31340"
+msgid "Auto-scrolling"
+msgstr "Iscurrimentu automàticu"
+
+msgctxt "#31341"
+msgid "Widget-listtype"
+msgstr "Tipu de lista de su trastu"
+
+msgctxt "#31342"
+msgid "List"
+msgstr "Lista"
+
+msgctxt "#31343"
+msgid "Fixed list"
+msgstr "Lista fissa"
+
+msgctxt "#31345"
+msgid "Texture/Icon on infopage"
+msgstr "Immàgine/icona in sa pàgina de informatziones"
+
+msgctxt "#31346"
+msgid "Studio logo"
+msgstr "Logotipu de s'istùdiu"
+
+msgctxt "#31347"
+msgid "Rating flag"
+msgstr "Indicadore de su votu"
+
+msgctxt "#31348"
+msgid "Movie Genre Icons"
+msgstr "Iconas de sos gèneres de films"
+
+msgctxt "#31349"
+msgid "Studio Icons"
+msgstr "Iconas de sos istùdios"
+
+msgctxt "#31350"
+msgid "Record Label Icons"
+msgstr "Iconas de sas etichetas de discos"
+
+msgctxt "#31352"
+msgid "Switch to full screen mode when music starts playing"
+msgstr "Passa a sa modalidade a ischermu intreu cando cumintzat sa riprodutzione de sa mùsica"
+
+msgctxt "#31354"
+msgid "Animate fanart/slideshow"
+msgstr "Ànima sa fanart/sa presentatzione"
+
+msgctxt "#31355"
+msgid "Normal"
+msgstr "Normale"
+
+msgctxt "#31356"
+msgid "Slow"
+msgstr "Lentu"
+
+msgctxt "#31357"
+msgid "Very slow"
+msgstr "Lentu meda"
+
+msgctxt "#31358"
+msgid "Fadetime"
+msgstr "Tempus de isfumadura"
+
+msgctxt "#31359"
+msgid "Customise power menu"
+msgstr "Personaliza su menù de istudadura"
+
+msgctxt "#31360"
+msgid "Log off: $INFO[system.profilename]"
+msgstr "Essi dae su profilu: $INFO[system.profilename]"
+
+msgctxt "#31361"
+msgid "Delete/Disable Settings Menu Item?"
+msgstr "Cheres iscantzellare/disabilitare s'elementu Impostatziones de su menù?"
+
+msgctxt "#31362"
+msgid "Are you sure you want to remove the Settings menu item?[CR]Please ensure that you have an alternative method of accessing Settings before you remove this menu item."
+msgstr "Ses seguru chi cheres bogare s'elementu Impostatziones de su menù?[CR]In antis de bogare custu elementu de su menù, assegura·ti de tènnere un'àtera manera de atzèdere a sas impostatziones."
+
+msgctxt "#31363"
+msgid "Power menu"
+msgstr "Menù de istudadura"
+
+msgctxt "#31364"
+msgid "Shutdown in: [B]$INFO[System.Alarmpos][/B]"
+msgstr "Istudadura intro de: [B]$INFO[System.Alarmpos][/B]"
+
+msgctxt "#31365"
+msgid "Use IMDB trailers (requires plugin.video.imdb.trailers)"
+msgstr "Imprea sos trailer de IMDB (tenet bisòngiu de plugin.video.imdb.trailers)"
+
+msgctxt "#31366"
+msgid "Show Filenames"
+msgstr "Ammustra sos nùmenes de sos archìvios"
+
+msgctxt "#31367"
+msgid "Focus Bars (List Views)"
+msgstr "Istangas de seletzione (vistas a lista)"
+
+msgctxt "#31368"
+msgid "Show unwatched episodes count"
+msgstr "Ammustra su nùmeru de episòdios non bidos"
+
+msgctxt "#31369"
+msgid "Shifted ClearArt"
+msgstr "ClearArt ispostadu"
+
+msgctxt "#31370"
+msgid "Year of release"
+msgstr "Annu de essida"
+
+msgctxt "#31371"
+msgid "total"
+msgstr "totale"
+
+msgctxt "#31372"
+msgid "last on"
+msgstr "ùrtima borta su"
+
+msgctxt "#31373"
+msgid "[B]Configure LibreELEC Settings[/B][CR][CR] •     Setup system settings[CR] •     Configure system updatesSetup and calibrate network[CR] •     Setup and calibrate network[CR] •     Configure connections [CR]"
+msgstr "[B]Cunfigura sas impostatziones de LibreELEC[/B][CR][CR] •     Cunfigura sas impostatziones de sistema[CR] •     Cunfigura sas atualizatziones de sistema[CR] •     Imposta e càlibra sa rete[CR] •     Cunfigura sas connessiones [CR]"
+
+msgctxt "#31374"
+msgid "[B]Configure CoreELEC Settings[/B][CR][CR] •     Setup system settings[CR] •     Configure system updatesSetup and calibrate network[CR] •     Setup and calibrate network[CR] •     Configure connections [CR]"
+msgstr "[B]Cunfigura sas impostatziones de CoreELEC[/B][CR][CR] •     Cunfigura sas impostatziones de sistema[CR] •     Cunfigura sas atualizatziones de sistema[CR] •     Imposta e càlibra sa rete[CR] •     Cunfigura sas connessiones [CR]"
+
+msgctxt "#31375"
+msgid "-"
+msgstr "-"
+
+msgctxt "#31376"
+msgid "n/a"
+msgstr "n/d"
+
+msgctxt "#31377"
+msgid "TBD"
+msgstr "De definire"
+
+msgctxt "#31378"
+msgid "Fallback label for ratings in list views"
+msgstr "Eticheta de riserva pro sos votos in sas vistas a lista"
+
+msgctxt "#31379"
+msgid "Size of Icons"
+msgstr "Mannària de sas iconas"
+
+msgctxt "#31380"
+msgid "Align"
+msgstr "Allìnia"
+
+msgctxt "#31381"
+msgid "left"
+msgstr "a manca"
+
+msgctxt "#31382"
+msgid "center"
+msgstr "a su tzentru"
+
+msgctxt "#31383"
+msgid "Fanart with ClearLogo"
+msgstr "Fanart cun ClearLogo"
+
+msgctxt "#31384"
+msgid "Fullsize EPG"
+msgstr "EPG a mannària intrea"
+
+msgctxt "#31385"
+msgid "Also use for widgets"
+msgstr "Imprea puru pro sos trastos"
+
+msgctxt "#31386"
+msgid "Also use for system-icons"
+msgstr "Imprea puru pro sas iconas de sistema"
+
+msgctxt "#31387"
+msgid "DiscArt Fallback-Type"
+msgstr "Tipu de immàgine de riserva de su discu"
+
+msgctxt "#31388"
+msgid "CD"
+msgstr "CD"
+
+msgctxt "#31389"
+msgid "Fake CD"
+msgstr "CD simuladu"
+
+msgctxt "#31390"
+msgid "Vinyl"
+msgstr "Vinile"
+
+msgctxt "#31391"
+msgid "Prefer tags instead of rating"
+msgstr "Preferi sas etichetas a su votu"
+
+msgctxt "#31392"
+msgid "Limit number of items in hub"
+msgstr "Lìmita su nùmeru de elementos in su tzentru"
+
+msgctxt "#31393"
+msgid "Show icons only"
+msgstr "Ammustra petzi sas iconas"
+
+msgctxt "#31394"
+msgid "Multi-Widgets"
+msgstr "Prus trastos"
+
+msgctxt "#31395"
+msgid "Gradient color for "
+msgstr "Colore de s'isfumadura pro "
+
+msgctxt "#31396"
+msgid "Gradient"
+msgstr "Isfumadura"
+
+msgctxt "#31397"
+msgid "Focus Bars (Settings, Homemenu Shortcuts)"
+msgstr "Istangas de seletzione (Impostatziones, incurtzaduras de su menù printzipale)"
+
+msgctxt "#31398"
+msgid "RAM"
+msgstr "RAM"
+
+msgctxt "#31399"
+msgid "Skin-Version:"
+msgstr "Versione de sa bestimenta:"
+
+msgctxt "#31400"
+msgid "Scroll behavior"
+msgstr "Cumportamentu de s'iscurrimentu"
+
+msgctxt "#31401"
+msgid "Aspect ratio"
+msgstr "Proportziones"
+
+msgctxt "#31402"
+msgid "Select aspect ratio for square widget"
+msgstr "Seletziona sas proportziones pro su trastu cuadradu"
+
+msgctxt "#31403"
+msgid "Scale"
+msgstr "Iscala"
+
+msgctxt "#31404"
+msgid "Sunrise at"
+msgstr "Arbèschida a sas"
+
+msgctxt "#31405"
+msgid "Sunset at"
+msgstr "Intrinada a sas"
+
+msgctxt "#31406"
+msgid "Square small"
+msgstr "Cuadradu piticu"
+
+msgctxt "#31407"
+msgid "Square medium"
+msgstr "Cuadradu mèdiu"
+
+msgctxt "#31408"
+msgid "Alternative"
+msgstr "Alternativu"
+
+msgctxt "#31409"
+msgid "Bigger"
+msgstr "Prus mannu"
+
+msgctxt "#31410"
+msgid "Home menu bar"
+msgstr "Istanga de su menù printzipale"
+
+msgctxt "#31411"
+msgid "Fullscreen widget"
+msgstr "Trastu a ischermu intreu"
+
+msgctxt "#31412"
+msgid " - Fullscreen"
+msgstr " - A ischermu intreu"
+
+msgctxt "#31413"
+msgid "Weather location"
+msgstr "Logu pro su mèteu"
+
+msgctxt "#31414"
+msgid "Widget 1"
+msgstr "Trastu 1"
+
+msgctxt "#31415"
+msgid "Widget 2"
+msgstr "Trastu 2"
+
+msgctxt "#31416"
+msgid "Widget 3"
+msgstr "Trastu 3"
+
+msgctxt "#31417"
+msgid "Widget 4"
+msgstr "Trastu 4"
+
+msgctxt "#31418"
+msgid "Widget 5"
+msgstr "Trastu 5"
+
+msgctxt "#31419"
+msgid "Big Poster"
+msgstr "Cartellone mannu"
+
+msgctxt "#31420"
+msgid "Lock view for"
+msgstr "Bloca sa vista pro"
+
+msgctxt "#31421"
+msgid "Images"
+msgstr "Immàgines"
+
+msgctxt "#31422"
+msgid "Big wide"
+msgstr "Largu meda"
+
+msgctxt "#31423"
+msgid "Big list"
+msgstr "Lista manna"
+
+msgctxt "#31424"
+msgid "Enable forced views (experimental)"
+msgstr "Abìlita sas vistas fortzadas (isperimentale)"
+
+msgctxt "#31425"
+msgid "Seconds"
+msgstr "Segundos"
+
+msgctxt "#31426"
+msgid "Reset forced views"
+msgstr "Riprìstina sas vistas fortzadas"
+
+msgctxt "#31427"
+msgid "Forced views"
+msgstr "Vistas fortzadas"
+
+msgctxt "#31428"
+msgid "Big icons"
+msgstr "Iconas mannas"
+
+msgctxt "#31429"
+msgid "more..."
+msgstr "àteru..."
+
+msgctxt "#31430"
+msgid "item"
+msgstr "elementu"
+
+msgctxt "#31431"
+msgid "Use old Arctic Zephyr window animation"
+msgstr "Imprea s'animatzione betza de sas ventanas de Arctic Zephyr"
+
+msgctxt "#31432"
+msgid "Alternative layout"
+msgstr "Dispositzione alternativa"
+
+msgctxt "#31433"
+msgid "Smart Shortcuts"
+msgstr "Incurtzaduras inteligentes"
+
+msgctxt "#31434"
+msgid "Movies and TV shows"
+msgstr "Films e sèries TV"
+
+msgctxt "#31435"
+msgid "Recently added Songs"
+msgstr "Cantzones annantas de reghente"
+
+msgctxt "#31436"
+msgid "Most played Songs"
+msgstr "Cantzones prus riproduidas"
+
+msgctxt "#31437"
+msgid "Use old jumpbar"
+msgstr "Imprea s'istanga de sartu betza"
+
+msgctxt "#31438"
+msgid "Genre Poster"
+msgstr "Cartellone de su gènere"
+
+msgctxt "#31439"
+msgid "Chapter markers"
+msgstr "Indicadores de sos capìtulos"
+
+msgctxt "#31441"
+msgid "RottenTomatoes & Metacritic"
+msgstr "RottenTomatoes e Metacritic"
+
+msgctxt "#31442"
+msgid "Select media flags"
+msgstr "Seletziona sos indicadores multimediales"
+
+msgctxt "#31443"
+msgid "Subtitle icon"
+msgstr "Icona de sos sutatìtulos"
+
+msgctxt "#31444"
+msgid "Subtitle extended info"
+msgstr "Informatziones estèndidas de sos sutatìtulos"
+
+msgctxt "#31445"
+msgid "Reminder enabled"
+msgstr "Ammentu abilitadu"
+
+msgctxt "#31446"
+msgid "Reminder Rule enabled"
+msgstr "Règula de ammentu abilitada"
+
+msgctxt "#31447"
+msgid "German Telecast Offers"
+msgstr "Programmas de sa televisione tedesca"
+
+msgctxt "#31448"
+msgid "Debugging"
+msgstr "Depuratzione"
+
+msgctxt "#31449"
+msgid "Extended debugging information"
+msgstr "Informatziones de depuratzione estèndidas"
+
+msgctxt "#31450"
+msgid "Extended grid"
+msgstr "Grìllia estèndida"
+
+msgctxt "#31451"
+msgid "Play next episode"
+msgstr "Riprodui s'episòdiu imbeniente"
+
+msgctxt "#31452"
+msgid "Widget"
+msgstr "Trastu"
+
+msgctxt "#31453"
+msgid "Edge distance"
+msgstr "Distàntzia dae s'oru"
+
+msgctxt "#31454"
+msgid "30px"
+msgstr "30px"
+
+msgctxt "#31455"
+msgid "Path intros"
+msgstr "Percursu de sas introdutziones"
+
+msgctxt "#31456"
+msgid "Trailer count"
+msgstr "Nùmeru de trailer"
+
+msgctxt "#31457"
+msgid "Some other"
+msgstr "Calicunu àteru"
+
+msgctxt "#31458"
+msgid "Video preview"
+msgstr "Anteprima de su vìdeu"
+
+msgctxt "#31459"
+msgid "DiscArt"
+msgstr "Immàgine de su discu"
+
+msgctxt "#31460"
+msgid "Fake Blu-ray"
+msgstr "Blu-ray simuladu"
+
+msgctxt "#31461"
+msgid "Artwork section"
+msgstr "Setzione de sas illustratziones"
+
+msgctxt "#31462"
+msgid "Landscape"
+msgstr "Orizontale"
+
+msgctxt "#31463"
+msgid "Artwork of"
+msgstr "Illustratziones de"
+
+msgctxt "#31464"
+msgid "Movies and episodes"
+msgstr "Films e episòdios"
+
+msgctxt "#31465"
+msgid "Random movies and episodes"
+msgstr "Films e episòdios a casu"
+
+msgctxt "#31466"
+msgid "Recent movies and episodes"
+msgstr "Films e episòdios reghentes"
+
+msgctxt "#31467"
+msgid "disabled"
+msgstr "disabilitadu"
+
+msgctxt "#31468"
+msgid "Required addons"
+msgstr "Cumplementos netzessàrios"
+
+msgctxt "#31469"
+msgid "Recommended addons"
+msgstr "Cumplementos cussigiados"
+
+msgctxt "#31470"
+msgid "Fixes"
+msgstr "Curretziones"
+
+msgctxt "#31471"
+msgid "Hidden video window to prevent audio errors"
+msgstr "Ventana de vìdeu cuada pro evitare errores de àudio"
+
+msgctxt "#31472"
+msgid "CoreELEC Settings"
+msgstr "Impostatziones de CoreELEC"
+
+msgctxt "#31473"
+msgid "Custom widget"
+msgstr "Trastu personalizadu"
+
+msgctxt "#31474"
+msgid "Configure custom widget"
+msgstr "Cunfigura su trastu personalizadu"
+
+msgctxt "#31475"
+msgid "Netflix fanart window"
+msgstr "Ventana de fanart Netflix"
+
+msgctxt "#31476"
+msgid "Boxed Set"
+msgstr "Colletzione in iscàtula"
+
+msgctxt "#31477"
+msgid "Widget 6"
+msgstr "Trastu 6"
+
+msgctxt "#31478"
+msgid "Indicators"
+msgstr "Indicadores"
+
+msgctxt "#31479"
+msgid "Clear home menu bar"
+msgstr "Istanga de su menù printzipale trasparente"
+
+msgctxt "#31480"
+msgid "HDR"
+msgstr "HDR"
+
+msgctxt "#31481"
+msgid "Blu-ray / HD DVD / DVD / WEB-DL"
+msgstr "Blu-ray / HD DVD / DVD / WEB-DL"
+
+msgctxt "#31482"
+msgid "IMDB Top 250"
+msgstr "IMDB Top 250"
+
+msgctxt "#31483"
+msgid "Audio Channels"
+msgstr "Canales de àudio"
+
+msgctxt "#31484"
+msgid "Spotlight widget path"
+msgstr "Percursu de su trastu Primu pranu"
+
+msgctxt "#31485"
+msgid "Origin"
+msgstr "Orìgine"
+
+msgctxt "#31486"
+msgid "Trakt"
+msgstr "Trakt"
+
+msgctxt "#31487"
+msgid "CPU"
+msgstr "CPU"
+
+msgctxt "#31488"
+msgid "On focus don't slide left"
+msgstr "Cando est seletzionadu, no iscùrrere a manca"
+
+msgctxt "#31489"
+msgid "Underlined homemenu items"
+msgstr "Elementos de su menù printzipale sutalineados"
+
+msgctxt "#31490"
+msgid "Auto scrolling widget title"
+msgstr "Iscurrimentu automàticu de su tìtulu de su trastu"
+
+msgctxt "#31491"
+msgid "Poster Flix v2"
+msgstr "Poster Flix v2"
+
+msgctxt "#31492"
+msgid "Paused"
+msgstr "In pàusa"
+
+msgctxt "#31493"
+msgid "Watched"
+msgstr "Bidos"
+
+msgctxt "#31494"
+msgid "New!"
+msgstr "Nou!"
+
+msgctxt "#31495"
+msgid "Alternative indicators"
+msgstr "Indicadores alternativos"
+
+msgctxt "#31496"
+msgid "Label"
+msgstr "Eticheta"
+
+msgctxt "#31497"
+msgid "Movies by this director"
+msgstr "Films de custu regista"
+
+msgctxt "#31498"
+msgid "Collection"
+msgstr "Colletzione"
+
+msgctxt "#31499"
+msgid "Auto scrolling titles"
+msgstr "Iscurrimentu automàticu de sos tìtulos"
+
+msgctxt "#31500"
+msgid "Prefer percentage"
+msgstr "Preferi sa pertzentuale"
+
+msgctxt "#31501"
+msgid "Prefer local list information"
+msgstr "Preferi sas informatziones de sa lista locale"
+
+msgctxt "#31502"
+msgid "On back, widgets do not return to initial position"
+msgstr "Cando torras in segus, sos trastos non torrant a sa positzione initziale"
+
+msgctxt "#31503"
+msgid "On up, when at first widget, do not jump back to last widget"
+msgstr "Cando incarcas a susu in su primu trastu, non torres a s'ùrtimu trastu"
+
+msgctxt "#31504"
+msgid "On down, when at last widget, widgets do not return to initial position"
+msgstr "Cando incarcas a bassu in s'ùrtimu trastu, sos trastos non torrant a sa positzione initziale"
+
+msgctxt "#31505"
+msgid "On up/down at first/last widget, go to last/first widget"
+msgstr "Cando incarcas a susu/a bassu in su primu/ùrtimu trastu, bae a s'ùrtimu/primu trastu"
+
+msgctxt "#31506"
+msgid "More clean & minimal"
+msgstr "Prus pulidu e sèmplitze"
+
+msgctxt "#31507"
+msgid "Layout options"
+msgstr "Optziones de dispositzione"
+
+msgctxt "#31508"
+msgid "Global"
+msgstr "Globale"
+
+msgctxt "#31509"
+msgid "4K Movies"
+msgstr "Films 4K"
+
+msgctxt "#31510"
+msgid "Recent recordings"
+msgstr "Registratziones reghentes"
+
+msgctxt "#31511"
+msgid "Grouped recent recordings"
+msgstr "Registratziones reghentes agrupadas"
+
+msgctxt "#31512"
+msgid "Grouped deleted recordings"
+msgstr "Registratziones iscantzelladas agrupadas"
+
+msgctxt "#31513"
+msgid "Override play function with TMDB helper play function"
+msgstr "Sostitui sa funtzione de riprodutzione cun cussa de s'Assistente TMDB"
+
+msgctxt "#31514"
+msgid "Show, if not empty"
+msgstr "Ammustra, si no est bòidu"
+
+msgctxt "#31515"
+msgid "Hide"
+msgstr "Cua"
+
+msgctxt "#31516"
+msgid "Last Played Radio Channels"
+msgstr "Ùrtimos canales de ràdiu ascurtados"
+
+msgctxt "#31517"
+msgid "Mini-EPG (vertical, only 5 Items)"
+msgstr "Mini-EPG (verticale, petzi 5 elementos)"
+
+msgctxt "#31518"
+msgid "Unwatched Tv Shows"
+msgstr "Sèries TV non bidas"
+
+msgctxt "#31519"
+msgid "Hide background of channel icon"
+msgstr "Cua s'isfundu de s'icona de su canale"
+
+msgctxt "#31520"
+msgid "for"
+msgstr "pro"
+
+msgctxt "#31521"
+msgid "Poster Wall"
+msgstr "Muru de cartellones"
+
+msgctxt "#31522"
+msgid "Fanart Flix v2"
+msgstr "Fanart Flix v2"
+
+msgctxt "#31523"
+msgid "Fanart Flix"
+msgstr "Fanart Flix"
+
+msgctxt "#31524"
+msgid "IMDB Position"
+msgstr "Positzione in IMDB"
+
+msgctxt "#31525"
+msgid "Use default MPAA rating icons"
+msgstr "Imprea sas iconas predefinidas de sa classificatzione MPAA"
+
+msgctxt "#31526"
+msgid "Use default selectbox"
+msgstr "Imprea sa casella de seletzione predefinida"
+
+msgctxt "#31527"
+msgid "Small Fanart"
+msgstr "Fanart pitica"
+
+msgctxt "#31528"
+msgid "Small Thumbnail"
+msgstr "Miniatura pitica"
+
+msgctxt "#31529"
+msgid "Small Poster Thumbnail"
+msgstr "Miniatura de cartellone pitica"
+
+msgctxt "#31530"
+msgid "Seasons Info v2"
+msgstr "Informatziones de sas istajones v2"
+
+msgctxt "#31531"
+msgid "Up Next Addon"
+msgstr "Cumplementu A sighire"
+
+msgctxt "#31532"
+msgid "Use thumbnail instead of fanart"
+msgstr "Imprea sa miniatura in logu de sa fanart"
+
+msgctxt "#31533"
+msgid "Clean and minimal"
+msgstr "Pulidu e sèmplitze"
+
+msgctxt "#31535"
+msgid "Hide plot, when widget is not focused"
+msgstr "Cua sa trama cando su trastu no est seletzionadu"
+
+msgctxt "#31536"
+msgid "Audio streams"
+msgstr "Flussos de àudio"
+
+msgctxt "#31537"
+msgid "Info slider"
+msgstr "Pannellu de informatziones chi iscurret"
+
+msgctxt "#31538"
+msgid "Blur radius"
+msgstr "Ràdiu de s'isfocadura"
+
+msgctxt "#31539"
+msgid "Blend (0-100%)"
+msgstr "Mistura (0-100%)"
+
+msgctxt "#31540"
+msgid "Image quality"
+msgstr "Calidade de s'immàgine"
+
+msgctxt "#31541"
+msgid "Bitsize"
+msgstr "Mannària de sos bits"
+
+msgctxt "#31542"
+msgid "Blur quality"
+msgstr "Calidade de s'isfocadura"
+
+msgctxt "#31543"
+msgid "Use colorbox script"
+msgstr "Imprea su script colorbox"
+
+msgctxt "#31550"
+msgid "Additional fanart"
+msgstr "Fanart agiuntiva"
+
+msgctxt "#31551"
+msgid "Try to lock skin colors/theme/fonts"
+msgstr "Proa a blocare sos colores/su tema/sos caràteres de sa bestimenta"
+
+msgctxt "#31553"
+msgid "Show logo AZR in settings"
+msgstr "Ammustra su logotipu AZR in sas impostatziones"
+
+msgctxt "#31554"
+msgid "HD Movies"
+msgstr "Films HD"
+
+msgctxt "#31555"
+msgid "Hide, when not focused"
+msgstr "Cua cando no est seletzionadu"
+
+msgctxt "#31556"
+msgid "Hide, when not focused/used"
+msgstr "Cua cando no est seletzionadu/impreadu"
+
+msgctxt "#31557"
+msgid "Hide seekbar"
+msgstr "Cua s'istanga de avantzamentu"
+
+msgctxt "#31558"
+msgid "Hide OSD"
+msgstr "Cua s'OSD"
+
+msgctxt "#31559"
+msgid "Scrolling text"
+msgstr "Testu chi iscurret"
+
+msgctxt "#31560"
+msgid "Numeric rating"
+msgstr "Votu numèricu"
+
+msgctxt "#31561"
+msgid "Artist slideshow"
+msgstr "Presentatzione de sos artistas"
+
+msgctxt "#31562"
+msgid "Reflections"
+msgstr "Riflessos"
+
+msgctxt "#31563"
+msgid "Borders"
+msgstr "Oros"
+
+msgctxt "#31564"
+msgid "Low list"
+msgstr "Lista bassa"
+
+msgctxt "#31565"
+msgid "Filenames"
+msgstr "Nùmenes de sos archìvios"
+
+msgctxt "#31566"
+msgid "CD and case"
+msgstr "CD e custòdia"
+
+msgctxt "#31567"
+msgid "Fallback image"
+msgstr "Immàgine de riserva"
+
+msgctxt "#31568"
+msgid "ClearLogo/Art"
+msgstr "ClearLogo/ClearArt"
+
+msgctxt "#31569"
+msgid "Clearlogo instead of title"
+msgstr "Clearlogo in logu de su tìtulu"
+
+msgctxt "#31570"
+msgid "Icon media flags"
+msgstr "Indicadores multimediales a iconas"
+
+msgctxt "#31571"
+msgid "Media flags"
+msgstr "Indicadores multimediales"
+
+msgctxt "#31572"
+msgid "Play/pause info"
+msgstr "Informatziones de riprodutzione/pàusa"
+
+msgctxt "#31573"
+msgid "Clock"
+msgstr "Rellògiu"
+
+msgctxt "#31574"
+msgid "PVR technical info"
+msgstr "Informatziones tècnicas de su PVR"
+
+msgctxt "#31575"
+msgid "Default selectbox"
+msgstr "Casella de seletzione predefinida"
+
+msgctxt "#31576"
+msgid "Scrollbar"
+msgstr "Istanga de iscurrimentu"
+
+msgctxt "#31577"
+msgid "Progress graphic"
+msgstr "Gràficu de avantzamentu"
+
+msgctxt "#31578"
+msgid "Hide widget label"
+msgstr "Cua s'eticheta de su trastu"
+
+msgctxt "#31579"
+msgid "Pixelsize"
+msgstr "Mannària de sos pixels"
+
+msgctxt "#31580"
+msgid "Effect settings"
+msgstr "Impostatziones de sos efetos"
+
+msgctxt "#31581"
+msgid "Enable blur / twotone / pixelate"
+msgstr "Abìlita isfocadura / duos tonos / pixeladu"
+
+msgctxt "#31582"
+msgid "Effect"
+msgstr "Efetu"
+
+msgctxt "#31583"
+msgid "Show behind slideshow"
+msgstr "Ammustra in palas de sa presentatzione"
+
+msgctxt "#31584"
+msgid "Make focused items glow"
+msgstr "Faghe lùghere sos elementos seletzionados"
+
+msgctxt "#31585"
+msgid "Zoom focused items"
+msgstr "Ismànnia sos elementos seletzionados"
+
+msgctxt "#31586"
+msgid "low"
+msgstr "bassa"
+
+msgctxt "#31587"
+msgid "medium"
+msgstr "mèdia"
+
+msgctxt "#31588"
+msgid "high"
+msgstr "arta"
+
+msgctxt "#31589"
+msgid "Enable auto scrolling for titles"
+msgstr "Abìlita s'iscurrimentu automàticu pro sos tìtulos"
+
+msgctxt "#31590"
+msgid "Glow intensity of focused items"
+msgstr "Intensidade de sa lughe de sos elementos seletzionados"
+
+msgctxt "#31591"
+msgid "V2"
+msgstr "V2"
+
+msgctxt "#31592"
+msgid "List type"
+msgstr "Tipu de lista"
+
+msgctxt "#31593"
+msgid "Enable auto playing trailers in flix views"
+msgstr "Abìlita sa riprodutzione automàtica de sos trailer in sas vistas flix"
+
+msgctxt "#31594"
+msgid "Stop playback on next"
+msgstr "Firma sa riprodutzione a s'elementu imbeniente"
+
+msgctxt "#31595"
+msgid "Try to hide black bars"
+msgstr "Proa a cuare sas fàscias nieddas"
+
+msgctxt "#31596"
+msgid "playing"
+msgstr "in riprodutzione"
+
+msgctxt "#31597"
+msgid "paused"
+msgstr "in pàusa"
+
+msgctxt "#31598"
+msgid "caching"
+msgstr "carrighende in sa memòria temporànea"
+
+msgctxt "#31599"
+msgid "Auto start delay"
+msgstr "Ritardu de s'aviu automàticu"
+
+msgctxt "#31600"
+msgid "Use old widget movement"
+msgstr "Imprea su movimentu betzu de sos trastos"
+
+msgctxt "#31603"
+msgid "Auto playing trailers"
+msgstr "Riprodutzione automàtica de sos trailer"
+
+msgctxt "#31604"
+msgid "None"
+msgstr "Perunu"
+
+msgctxt "#31605"
+msgid "Medium"
+msgstr "Mèdia"
+
+msgctxt "#31606"
+msgid "Maximal"
+msgstr "Màssimu"
+
+msgctxt "#31607"
+msgid "On back, jump to first item in widget list"
+msgstr "Cando torras in segus, sàrtia a su primu elementu de sa lista de trastos"
+
+msgctxt "#31608"
+msgid "After that, focus home menu"
+msgstr "A pustis, seletziona su menù printzipale"
+
+msgctxt "#31623"
+msgid "If home menu is focused, jump to widgets on back"
+msgstr "Si su menù printzipale est seletzionadu, sàrtia a sos trastos cando torras in segus"
+
+msgctxt "#31625"
+msgid "Disable addons fanart"
+msgstr "Disabìlita sa fanart de sos cumplementos"
+
+msgctxt "#31626"
+msgid "Only, when widget is focused"
+msgstr "Petzi cando su trastu est seletzionadu"
+
+msgctxt "#31628"
+msgid "Hide mouse warning"
+msgstr "Cua s'avisu de su sòrighe"
+
+msgctxt "#31629"
+msgid "EDL markers"
+msgstr "Indicadores EDL"
+
+msgctxt "#31630"
+msgid "Hub widget content type"
+msgstr "Tipu de cuntenutu de su trastu de su tzentru"
+
+msgctxt "#31631"
+msgid "Playback action when video info dialog is shown"
+msgstr "Atzione de riprodutzione cando s'ammustrat sa ventana de informatziones de su vìdeu"
+
+msgctxt "#31632"
+msgid "Stop playback when item is no longer focused"
+msgstr "Firma sa riprodutzione cando s'elementu no est prus seletzionadu"
+
+msgctxt "#31643"
+msgid "LibreELEC Settings"
+msgstr "Impostatziones de LibreELEC"
+
+msgctxt "#31650"
+msgid "Is playing"
+msgstr "In riprodutzione"
+
+msgctxt "#31651"
+msgid "Icon"
+msgstr "Icona"
+
+msgctxt "#31652"
+msgid "Use embuary helper instead of litebox"
+msgstr "Imprea s'Assistente Embuary in logu de litebox"
+
+msgctxt "#31653"
+msgid "blur"
+msgstr "isfocadura"
+
+msgctxt "#31654"
+msgid "Disable reflections"
+msgstr "Disabìlita sos riflessos"
+
+msgctxt "#31655"
+msgid "For lower cpu's"
+msgstr "Pro CPU prus dèbiles"
+
+msgctxt "#31656"
+msgid "Disable borders"
+msgstr "Disabìlita sos oros"
+
+msgctxt "#31657"
+msgid "Theme background image"
+msgstr "Immàgine de isfundu de su tema"
+
+msgctxt "#31658"
+msgid "Now playing"
+msgstr "In riprodutzione como"
+
+msgctxt "#31663"
+msgid "Now playing..."
+msgstr "In riprodutzione como..."
+
+msgctxt "#31664"
+msgid "User rating overrides"
+msgstr "Su votu de s'utente tenet prioridade"
+
+msgctxt "#31666"
+msgid "Star rating and value"
+msgstr "Votu cun isteddos e valore"
+
+msgctxt "#31667"
+msgid "Animated artwork"
+msgstr "Illustratziones animadas"
+
+msgctxt "#31668"
+msgid "Path to additional animated posters"
+msgstr "Percursu de sos cartellones animados agiuntivos"
+
+msgctxt "#31670"
+msgid "Show player controls"
+msgstr "Ammustra sos controllos de su leghidore"
+
+msgctxt "#31671"
+msgid "On right"
+msgstr "A dereta"
+
+msgctxt "#31672"
+msgid "On up"
+msgstr "In susu"
+
+msgctxt "#31673"
+msgid "Show clearart"
+msgstr "Ammustra su clearart"
+
+msgctxt "#31674"
+msgid "Critics consensus"
+msgstr "Cunsensu de sa crìtica"
+
+msgctxt "#31675"
+msgid "Use artwork module for PVR artwork"
+msgstr "Imprea su mòdulu de illustratziones pro sas illustratziones de su PVR"
+
+msgctxt "#31676"
+msgid "Ratings"
+msgstr "Votos"
+
+msgctxt "#31677"
+msgid "Show detailed info when video starts (in seconds)"
+msgstr "Ammustra sas informatziones detalliadas cando cumintzat su vìdeu (in segundos)"
+
+msgctxt "#31678"
+msgid "Customized"
+msgstr "Personalizadu"
+
+msgctxt "#31679"
+msgid "Color presets"
+msgstr "Colores predefinidos"
+
+msgctxt "#31680"
+msgid "Preset"
+msgstr "Impostatzione predefinida"
+
+msgctxt "#31681"
+msgid "Sunny pink"
+msgstr "Rosu solare"
+
+msgctxt "#31682"
+msgid "Sky blue"
+msgstr "Biaitu chelu"
+
+msgctxt "#31683"
+msgid "Fruity orange"
+msgstr "Arantzu bivu"
+
+msgctxt "#31684"
+msgid "Aqua blue"
+msgstr "Biaitu de abba"
+
+msgctxt "#31685"
+msgid "Light green"
+msgstr "Birde craru"
+
+msgctxt "#31686"
+msgid "Steel gray"
+msgstr "Murru atzàrgiu"
+
+msgctxt "#31687"
+msgid "Save color configuration"
+msgstr "Sarva sa cunfiguratzione de sos colores"
+
+msgctxt "#31688"
+msgid "Overwrite existing color configuration?"
+msgstr "Cheres sostituire sa cunfiguratzione de sos colores chi b'est giai?"
+
+msgctxt "#31689"
+msgid "Hide PVR recording dialog"
+msgstr "Cua sa ventana de registratzione de su PVR"
+
+msgctxt "#31690"
+msgid "Player"
+msgstr "Leghidore"
+
+msgctxt "#31691"
+msgid "Players"
+msgstr "Giogadores"
+
+msgctxt "#31692"
+msgid "Local"
+msgstr "Locale"
+
+msgctxt "#31693"
+msgid "Online"
+msgstr "In lìnia"
+
+msgctxt "#31694"
+msgid "Game studio/flag icons"
+msgstr "Iconas de s'istùdiu/indicadores de sos giogos"
+
+msgctxt "#31699"
+msgid "Pick a color..."
+msgstr "Issèbera unu colore..."
+
+msgctxt "#31700"
+msgid "Set color"
+msgstr "Imposta su colore"
+
+msgctxt "#31701"
+msgid "Color palette"
+msgstr "Gama de colores"
+
+msgctxt "#31702"
+msgid "Use thumb for episodes background"
+msgstr "Imprea sa miniatura comente isfundu de sos episòdios"
+
+msgctxt "#31703"
+msgid "Small landscape"
+msgstr "Immàgine orizontale pitica"
+
+msgctxt "#31704"
+msgid "Small fanart"
+msgstr "Fanart pitica"
+
+msgctxt "#31705"
+msgid "Small poster fanart"
+msgstr "Fanart a cartellone pitica"
+
+msgctxt "#31706"
+msgid "Use keyart instead of poster"
+msgstr "Imprea su keyart in logu de su cartellone"
+
+msgctxt "#31707"
+msgid "Rating stars"
+msgstr "Isteddos de votu"
+
+msgctxt "#31708"
+msgid "Auto show now playing info after 5 seconds delay if hidden"
+msgstr "Ammustra in automàticu sas informatziones de \"In riprodutzione como\" a pustis de 5 segundos, si sunt cuadas"
+
+msgctxt "#31709"
+msgid "Only hide menu items"
+msgstr "Cua petzi sos elementos de su menù"
+
+msgctxt "#31711"
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+msgctxt "#31718"
+msgid "Sandy yellow"
+msgstr "Grogu de arena"

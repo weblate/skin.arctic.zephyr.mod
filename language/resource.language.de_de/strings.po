@@ -5,17 +5,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: XBMC Skins\n"
-"Report-Msgid-Bugs-To: alanwww1@xbmc.org\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2023-02-24 08:45+0000\n"
-"Last-Translator: Demian <Demian@gmx.co.uk>\n"
+"PO-Revision-Date: 2026-12-21 18:08+0000\n"
+"Last-Translator: enterthedragon <julian@hotmail.de>\n"
 "Language-Team: German <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-arctic-zephyr-mod/de_de/>\n"
 "Language: de_de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#31000"
 msgid "Limit number of items in widget"
@@ -123,7 +123,7 @@ msgstr "Clear-Logo anzeigen"
 
 msgctxt "#31026"
 msgid "Videolyrics"
-msgstr "Videosongtexte"
+msgstr "Videoliedtexte"
 
 msgctxt "#31027"
 msgid "Shifted"
@@ -155,7 +155,7 @@ msgstr "Fanart anstatt Landscape verwenden (Staffeln)"
 
 msgctxt "#31034"
 msgid "Hide bar/CD on lyrics"
-msgstr "Leiste/CD bei Songtext ausblenden"
+msgstr "Leiste/CD bei Liedtext ausblenden"
 
 msgctxt "#31035"
 msgid "Show PVR technical info"
@@ -947,7 +947,7 @@ msgstr "Banner anzeigen?"
 
 msgctxt "#31236"
 msgid "Now playing..."
-msgstr "Gerade läuft..."
+msgstr "Gerade läuft …"
 
 msgctxt "#31237"
 msgid "Use minimal busy loader in header"
@@ -975,7 +975,7 @@ msgstr "Bereitgestellt von themoviedb.org"
 
 msgctxt "#31243"
 msgid "Hide OSD on lyrics"
-msgstr "OSD bei Songtext ausblenden"
+msgstr "OSD bei Liedtexten ausblenden"
 
 msgctxt "#31244"
 msgid "Banner Wall"
@@ -1699,7 +1699,7 @@ msgstr "Große Symbole"
 
 msgctxt "#31429"
 msgid "more..."
-msgstr "mehr..."
+msgstr "mehr …"
 
 msgctxt "#31430"
 msgid "item"
@@ -2447,7 +2447,7 @@ msgstr "Gerade läuft"
 
 msgctxt "#31663"
 msgid "Now playing..."
-msgstr "Läuft gerade..."
+msgstr "Gerade läuft …"
 
 msgctxt "#31664"
 msgid "User rating overrides"
@@ -2483,27 +2483,27 @@ msgstr "Clear-Art anzeigen"
 
 msgctxt "#31674"
 msgid "Critics consensus"
-msgstr ""
+msgstr "Kritikerkonsens"
 
 msgctxt "#31675"
 msgid "Use artwork module for PVR artwork"
-msgstr ""
+msgstr "Artwork-Modul für PVR-Artwork verwenden"
 
 msgctxt "#31676"
 msgid "Ratings"
-msgstr ""
+msgstr "Bewertungen"
 
 msgctxt "#31677"
 msgid "Show detailed info when video starts (in seconds)"
-msgstr ""
+msgstr "Detaillierte Infos beim Videostart anzeigen (in Sekunden)"
 
 msgctxt "#31678"
 msgid "Customized"
-msgstr ""
+msgstr "Benutzerdefiniert"
 
 msgctxt "#31679"
 msgid "Color presets"
-msgstr ""
+msgstr "Farbvoreinstellungen"
 
 msgctxt "#31680"
 msgid "Preset"
@@ -2511,39 +2511,39 @@ msgstr "Voreinstellung"
 
 msgctxt "#31681"
 msgid "Sunny pink"
-msgstr ""
+msgstr "Sonniges Pink"
 
 msgctxt "#31682"
 msgid "Sky blue"
-msgstr ""
+msgstr "Himmelblau"
 
 msgctxt "#31683"
 msgid "Fruity orange"
-msgstr ""
+msgstr "Fruchtiges Orange"
 
 msgctxt "#31684"
 msgid "Aqua blue"
-msgstr ""
+msgstr "Aquablau"
 
 msgctxt "#31685"
 msgid "Light green"
-msgstr ""
+msgstr "Hellgrün"
 
 msgctxt "#31686"
 msgid "Steel gray"
-msgstr ""
+msgstr "Stahlgrau"
 
 msgctxt "#31687"
 msgid "Save color configuration"
-msgstr ""
+msgstr "Farbkonfiguration speichern"
 
 msgctxt "#31688"
 msgid "Overwrite existing color configuration?"
-msgstr ""
+msgstr "Bestehende Farbkonfiguration überschreiben?"
 
 msgctxt "#31689"
 msgid "Hide PVR recording dialog"
-msgstr ""
+msgstr "PVR-Aufnahmedialog ausblenden"
 
 msgctxt "#31690"
 msgid "Player"
@@ -2551,7 +2551,7 @@ msgstr "Player"
 
 msgctxt "#31691"
 msgid "Players"
-msgstr ""
+msgstr "Player"
 
 msgctxt "#31692"
 msgid "Local"
@@ -2559,63 +2559,63 @@ msgstr "Lokal"
 
 msgctxt "#31693"
 msgid "Online"
-msgstr ""
+msgstr "Online"
 
 msgctxt "#31694"
 msgid "Game studio/flag icons"
-msgstr ""
+msgstr "Spieleentwickler-/Flaggen-Symbole"
 
 msgctxt "#31699"
 msgid "Pick a color..."
-msgstr ""
+msgstr "Farbe auswählen …"
 
 msgctxt "#31700"
 msgid "Set color"
-msgstr ""
+msgstr "Farbe festlegen"
 
 msgctxt "#31701"
 msgid "Color palette"
-msgstr ""
+msgstr "Farbpalette"
 
 msgctxt "#31702"
 msgid "Use thumb for episodes background"
-msgstr ""
+msgstr "Vorschaubild als Hintergrund für Episoden verwenden"
 
 msgctxt "#31703"
 msgid "Small landscape"
-msgstr ""
+msgstr "Kleines Querformat"
 
 msgctxt "#31704"
 msgid "Small fanart"
-msgstr ""
+msgstr "Kleine Fanart"
 
 msgctxt "#31705"
 msgid "Small poster fanart"
-msgstr ""
+msgstr "Kleine Poster-Fanart"
 
 msgctxt "#31706"
 msgid "Use keyart instead of poster"
-msgstr ""
+msgstr "Keyart statt Poster verwenden"
 
 msgctxt "#31707"
 msgid "Rating stars"
-msgstr ""
+msgstr "Bewertungssterne"
 
 msgctxt "#31708"
 msgid "Auto show now playing info after 5 seconds delay if hidden"
-msgstr ""
+msgstr "„Gerade läuft“-Infos nach 5 Sekunden Verzögerung automatisch anzeigen, falls ausgeblendet"
 
 msgctxt "#31709"
 msgid "Only hide menu items"
-msgstr ""
+msgstr "Nur Menüpunkte ausblenden"
 
 msgctxt "#31711"
 msgid "Wikipedia"
-msgstr ""
+msgstr "Wikipedia"
 
 msgctxt "#31718"
 msgid "Sandy yellow"
-msgstr ""
+msgstr "Sandgelb"
 
 #~ msgctxt "#31179"
 #~ msgid "Show clearlogo"
